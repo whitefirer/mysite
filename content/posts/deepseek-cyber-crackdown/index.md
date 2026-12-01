@@ -7,7 +7,7 @@ lastmod: 2026-10-30T09:00:00+08:00
 slug: "deepseek-cyber-crackdown"
 author: "whitefirer"
 authorLink: "https://whitefirer.org"
-draft: false
+draft: true
 hiddenFromHomePage: false
 sticky: false
 tags: ["AI", "LLM", "安全", "DeepSeek", "Kimi", "GLM"]
